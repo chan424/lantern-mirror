@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lantern Mirror — Plane Mirror Laboratory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lab">
+  <header>
+    <h1>Lantern Mirror</h1>
+    <p>Plane mirror laboratory. Place mirrors, aim a ray, and watch the law of reflection.</p>
+  </header>
+  <div class="workspace">
+    <canvas id="bench" width="900" height="600"></canvas>
+    <aside class="controls">
+      <h2>Controls</h2>
+      <label>Ray angle <span id="angle-val">45</span>°</label>
+      <input type="range" id="ray-angle" min="0" max="360" value="45">
+      <label>Ray origin X <span id="ox-val">100</span></label>
+      <input type="range" id="ray-ox" min="50" max="850" value="100">
+      <label>Ray origin Y <span id="oy-val">300</span></label>
+      <input type="range" id="ray-oy" min="50" max="550" value="300">
+      <button id="add-mirror">Add mirror</button>
+      <button id="clear-mirrors">Clear mirrors</button>
+      <button id="save-setup">Save setup</button>
+      <button id="load-setup">Load setup</button>
+      <div class="info">
+        <p id="status">Place a mirror, then adjust the ray.</p>
+        <p>Incident angle and reflected angle are equal. Drag mirror ends to rotate or move.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
